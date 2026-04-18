@@ -1,0 +1,4 @@
+interface:
+  display_name: "write-book"
+  short_description: "Turn any source material (YouTube, podcasts, articles, courses) into a Chinese EPUB book"
+  default_prompt: "Use this skill to turn source material into a structured Chinese book manuscript. Maintain task_plan.md, findings.md, and progress.md throughout the project. Reuse source images or other informative assets where they materially help. Keep Markdown as the working draft. After the first full Markdown draft, audit it against the inputs for lost information. Run a late talk-normal review (see SKILL.md) and fix wording without reducing information density. Export EPUB by default with a Chinese title and Chinese filename unless the user explicitly asks for another output."
